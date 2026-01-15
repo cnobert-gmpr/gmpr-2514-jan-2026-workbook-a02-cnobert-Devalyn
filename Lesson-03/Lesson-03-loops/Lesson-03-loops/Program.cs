@@ -1,2 +1,2 @@
-﻿using var game = new Lesson_03_loops.Game1();
+﻿using var game = new Lesson_03_loops.LoopGame();
 game.Run();
